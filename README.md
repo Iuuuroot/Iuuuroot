@@ -18,7 +18,7 @@
 
 | Project | What it is | Stack | Get it |
 | --- | --- | --- | --- |
-| 🃏 **[CardMark](https://github.com/Iuuuroot/cardmark)** | Your Markdown notes are already flashcards. Desktop GUI + CLI with SM-2 spaced repetition, photo/image cards, statistics, and Anki/CSV export. Bilingual EN / 繁體中文. | Python · Tkinter · Pillow · PyInstaller | [⬇️ Windows EXE](https://github.com/Iuuuroot/cardmark/releases/latest) |
+| 🃏 **[CardMark](https://github.com/Iuuuroot/cardmark)** | Your Markdown notes are already flashcards. Desktop + Android flashcard app: SM-2, photo cards, text-to-speech, multiple choice, timed exams, statistics page with heatmap, CSV/Anki import, progress backup. Bilingual EN / 繁體中文, night theme. | Python · Tkinter · Capacitor · PyInstaller | [⬇️ EXE + APK](https://github.com/Iuuuroot/cardmark/releases/latest) |
 | 🎮 **[Off-Key Dodge](https://github.com/Iuuuroot/off-key-dodge)** | Bilingual 2D arcade dodge game — a crying red bird dodging off-key songs. Touch joystick, custom audio, PWA, and automated Android APK + Windows EXE builds for every release. | HTML5 Canvas · JavaScript · Capacitor · GitHub Actions | [▶️ Play in browser](https://iuuuroot.github.io/off-key-dodge/) · [📱 APK](https://github.com/Iuuuroot/off-key-dodge/releases/latest) |
 
 > 🔧 Also tinkering with hardware / PC builds in private repos.
@@ -68,7 +68,7 @@
 
 | 專案 | 是什麼 | 技術 | 下載 |
 | --- | --- | --- | --- |
-| 🃏 **[CardMark](https://github.com/Iuuuroot/cardmark)** | 你的 Markdown 筆記本來就是字卡。桌面 GUI＋命令列，SM-2 間隔重複、拍照／圖片卡、統計面板、Anki/CSV 匯出，中英雙語介面。 | Python · Tkinter · Pillow · PyInstaller | [⬇️ Windows EXE](https://github.com/Iuuuroot/cardmark/releases/latest) |
+| 🃏 **[CardMark](https://github.com/Iuuuroot/cardmark)** | 你的 Markdown 筆記本來就是字卡。桌面＋Android 字卡 App：SM-2、拍照卡、語音朗讀、選擇題、計時考試、統計頁熱力圖、CSV/Anki 匯入、進度備份，中英雙語＋夜晚主題。 | Python · Tkinter · Capacitor · PyInstaller | [⬇️ EXE + APK](https://github.com/Iuuuroot/cardmark/releases/latest) |
 | 🎮 **[Off-Key Dodge](https://github.com/Iuuuroot/off-key-dodge)** | 雙語 2D 街機閃避遊戲——哭哭紅鳥閃躲走音的歌。觸控搖桿、自製音效、PWA，每個版本自動打包 Android APK＋Windows EXE。 | HTML5 Canvas · JavaScript · Capacitor · GitHub Actions | [▶️ 線上玩](https://iuuuroot.github.io/off-key-dodge/) · [📱 APK](https://github.com/Iuuuroot/off-key-dodge/releases/latest) |
 
 > 🔧 私人 repo 裡也在玩硬體／PC 組裝相關專案。

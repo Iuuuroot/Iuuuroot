@@ -7,7 +7,7 @@
 **Building polished tools and games — zero-dependency, bilingual, and shipped as real downloads.**
 
 [![Play Off-Key Dodge](https://img.shields.io/badge/🎮_Play-Off--Key_Dodge-ff4558?style=for-the-badge)](https://iuuuroot.github.io/off-key-dodge/)
-[![Download MD-FLASHDRILL](https://img.shields.io/badge/🃏_Download-MD--FLASHDRILL-111111?style=for-the-badge)](https://github.com/Iuuuroot/md-flashdrill/releases/latest)
+[![Download CardMark](https://img.shields.io/badge/🃏_Download-CardMark-111111?style=for-the-badge)](https://github.com/Iuuuroot/cardmark/releases/latest)
 [![Android APK](https://img.shields.io/badge/📱_Android-APK-3ddc84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Iuuuroot/off-key-dodge/releases/latest)
 
 </div>
@@ -18,7 +18,7 @@
 
 | Project | What it is | Stack | Get it |
 | --- | --- | --- | --- |
-| 🃏 **[MD-FLASHDRILL](https://github.com/Iuuuroot/md-flashdrill)** | Your Markdown notes are already flashcards. Desktop GUI + CLI with SM-2 spaced repetition, photo/image cards, statistics, and Anki/CSV export. Bilingual EN / 繁體中文. | Python · Tkinter · Pillow · PyInstaller | [⬇️ Windows EXE](https://github.com/Iuuuroot/md-flashdrill/releases/latest) |
+| 🃏 **[CardMark](https://github.com/Iuuuroot/cardmark)** | Your Markdown notes are already flashcards. Desktop GUI + CLI with SM-2 spaced repetition, photo/image cards, statistics, and Anki/CSV export. Bilingual EN / 繁體中文. | Python · Tkinter · Pillow · PyInstaller | [⬇️ Windows EXE](https://github.com/Iuuuroot/cardmark/releases/latest) |
 | 🎮 **[Off-Key Dodge](https://github.com/Iuuuroot/off-key-dodge)** | Bilingual 2D arcade dodge game — a crying red bird dodging off-key songs. Touch joystick, custom audio, PWA, and automated Android APK + Windows EXE builds for every release. | HTML5 Canvas · JavaScript · Capacitor · GitHub Actions | [▶️ Play in browser](https://iuuuroot.github.io/off-key-dodge/) · [📱 APK](https://github.com/Iuuuroot/off-key-dodge/releases/latest) |
 
 > 🔧 Also tinkering with hardware / PC builds in private repos.
@@ -68,7 +68,7 @@
 
 | 專案 | 是什麼 | 技術 | 下載 |
 | --- | --- | --- | --- |
-| 🃏 **[MD-FLASHDRILL](https://github.com/Iuuuroot/md-flashdrill)** | 你的 Markdown 筆記本來就是字卡。桌面 GUI＋命令列，SM-2 間隔重複、拍照／圖片卡、統計面板、Anki/CSV 匯出，中英雙語介面。 | Python · Tkinter · Pillow · PyInstaller | [⬇️ Windows EXE](https://github.com/Iuuuroot/md-flashdrill/releases/latest) |
+| 🃏 **[CardMark](https://github.com/Iuuuroot/cardmark)** | 你的 Markdown 筆記本來就是字卡。桌面 GUI＋命令列，SM-2 間隔重複、拍照／圖片卡、統計面板、Anki/CSV 匯出，中英雙語介面。 | Python · Tkinter · Pillow · PyInstaller | [⬇️ Windows EXE](https://github.com/Iuuuroot/cardmark/releases/latest) |
 | 🎮 **[Off-Key Dodge](https://github.com/Iuuuroot/off-key-dodge)** | 雙語 2D 街機閃避遊戲——哭哭紅鳥閃躲走音的歌。觸控搖桿、自製音效、PWA，每個版本自動打包 Android APK＋Windows EXE。 | HTML5 Canvas · JavaScript · Capacitor · GitHub Actions | [▶️ 線上玩](https://iuuuroot.github.io/off-key-dodge/) · [📱 APK](https://github.com/Iuuuroot/off-key-dodge/releases/latest) |
 
 > 🔧 私人 repo 裡也在玩硬體／PC 組裝相關專案。
